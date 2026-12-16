@@ -55,3 +55,6 @@ Lượt 6 là chỗ tôi phải sửa: agent định để 6 tiêu chí với k�
 |---|---|---|---|
 | Brainstorm | 8 | 0 | Không |
 | Plan | 2 | 1 (agent xin `git commit`, chọn "No" và tự commit) | Không |
+
+## Ghi chú
+- Chặng 5 (phản biện spec và plan "sắp xếp danh sách việc") nằm ở `ai-critique/todo-sort/`; lịch sử commit của repo đó ghi trong `ai-critique/todo-sort/LICH_SU_COMMIT.md`.
